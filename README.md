@@ -44,87 +44,22 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-- **[Pendo](https://www.pendo.io/)**  
-
-  Comprehensive product experience platform combining analytics, in-app guidance, feedback, and roadmapping for enterprise PLG and digital adoption.
-
-
-
-- **[Appcues](https://www.appcues.com/)**  
-
-  User onboarding and in-app engagement platform focused on fast, no-code experiences across web, mobile, email, and push.
-
-
-
-- **[Userpilot](https://userpilot.com/)**  
-
-  Product growth platform that unifies analytics, onboarding, in-app messaging, and feedback for mid-market SaaS teams.
-
-
-
-- **[Userflow](https://www.userflow.com/)**  
-
-  Product adoption and onboarding tool with strong flow builders, analytics, and AI-assisted guidance features.
-
-
-
-- **[Chameleon](https://www.chameleon.io/)**  
-
-  Design-oriented product adoption platform for building tours, tooltips, and surveys with high customization.
-
-
-
-- **[CommandBar](https://www.commandbar.com/)**  
-
-  AI-powered in-app assistance and command palette platform that helps users discover features and complete tasks.
-
-
-
-- **[Hopscotch](https://www.hopscotch.club/)**  
-
-  Product adoption and interactive demo / onboarding experiences aimed at improving activation and feature discovery.
-
-
-
-- **[Navattic](https://www.navattic.com/)**  
-
-  Interactive product demo and guided tour platform used heavily in PLG and sales-assisted motions.
-
-
-
-- **[Endgame](https://www.endgame.io/)**  
-
-  Product-led growth and customer success tooling focused on activation, expansion, and in-product experiences.
-
-
-
-- **[Stonly](https://www.stonly.com/)**  
-
-  Knowledge base and interactive guidance platform that supports self-serve support and in-product help.
-
-
-
-- **[Amplitude](https://amplitude.com/)**  
-
-  Leading product analytics platform for behavioral insights, experimentation, and growth analysis at scale.
-
-
-
-- **[PostHog](https://posthog.com/)**  
-
-  All-in-one product analytics, session replay, feature flags, experiments, and surveys platform with a strong open-source core.
-
-
-
-- **[Gainsight PX](https://www.gainsight.com/product-experience/)**  
-
-  Product experience and digital adoption platform focused on in-app guidance, analytics, and customer success alignment.
-
-
-
-- **[Heap](https://www.heap.io/)**  
-
-  Autocapture-focused product analytics platform that automatically tracks user interactions for exploratory analysis.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Pendo](https://www.pendo.io/)** | Comprehensive product experience platform combining analytics, in-app guidance, feedback, and roadmapping for enterprise PLG and digital adoption. | $15,000/year (Base plan estimated) | Free forever (up to 500 Monthly Active Users) |
+| **[Appcues](https://www.appcues.com/)** | User onboarding and in-app engagement platform focused on fast, no-code experiences across web, mobile, email, and push. | $249/month (Essentials plan, annual billing) | 14-day free trial (no free forever plan) |
+| **[Userpilot](https://userpilot.com/)** | Product growth platform that unifies analytics, onboarding, in-app messaging, and feedback for mid-market SaaS teams. | $299/month (Starter plan up to 2,000 MAUs) | 14-day free trial (no free forever plan) |
+| **[Userflow](https://www.userflow.com/)** | Product adoption and onboarding tool with strong flow builders, analytics, and AI-assisted guidance features. | $240/month (Startup plan up to 3,000 MAUs) | 14-day free trial (no free forever plan) |
+| **[Chameleon](https://www.chameleon.io/)** | Design-oriented product adoption platform for building tours, tooltips, and surveys with high customization. | $279/month (Startup plan up to 2,000 MTUs) | 14-day free trial (no free forever plan) |
+| **[CommandBar](https://www.commandbar.com/)** | AI-powered in-app assistance and command palette platform that helps users discover features and complete tasks. | $249/month (Standard plan) | Free trial / Demo request available (no free forever plan) |
+| **[Hopscotch](https://www.hopscotch.club/)** | Product adoption and interactive demo / onboarding experiences aimed at improving activation and feature discovery. | $99/month (Starter plan) | 14-day free trial |
+| **[Navattic](https://www.navattic.com/)** | Interactive product demo and guided tour platform used heavily in PLG and sales-assisted motions. | $500/month (Base plan) | Free Starter plan (1 user seat, 1 interactive demo capture) |
+| **[Endgame](https://www.endgame.io/)** | Product-led growth and customer success tooling focused on activation, expansion, and in-product experiences. | $1,000/month (Growth plan) | 14-day free trial / Demo access |
+| **[Stonly](https://www.stonly.com/)** | Knowledge base and interactive guidance platform that supports self-serve support and in-product help. | $124/month (Starter plan) | Free plan (up to 5 guides & 1,000 guide views/month) |
+| **[Amplitude](https://amplitude.com/)** | Leading product analytics platform for behavioral insights, experimentation, and growth analysis at scale. | $49/month (Plus plan starting over free tier) | Free forever (up to 2,000,000 events/month) |
+| **[PostHog](https://posthog.com/)** | All-in-one product analytics, session replay, feature flags, experiments, and surveys platform with a strong open-source core. | $0.00005/event (Pay-as-you-go above free tier) | Free forever (1,000,000 events & 5,000 recordings/month) |
+| **[Gainsight PX](https://www.gainsight.com/product-experience/)** | Product experience and digital adoption platform focused on in-app guidance, analytics, and customer success alignment. | $500/month (PX Essentials estimated) | Free tier (up to 100 Monthly Active Users) |
+| **[Heap](https://www.heap.io/)** | Autocapture-focused product analytics platform that automatically tracks user interactions for exploratory analysis. | $3,600/year (Growth plan starting tier) | Free forever (up to 10,000 sessions/month) |
 
 
 
