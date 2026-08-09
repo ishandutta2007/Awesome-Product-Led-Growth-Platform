@@ -1,198 +1,155 @@
-# Awesome-Product-Led-Growth-Platform
+# 🚀 Awesome Product-Led Growth (PLG) Platform & Ecosystem
 
-## Top Product-Led Growth (PLG) Platforms Ecosystem
+<div align="center">
 
+![Awesome Product-Led Growth Platform Banner](./assets/banner.svg)
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Product-Led-Growth-Platform"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Product-Led-Growth-Platform?style=social" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Product-Led-Growth-Platform/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Product-Led-Growth-Platform?style=social" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Product-Led-Growth-Platform/stargazers"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Product-Led-Growth-Platform?style=flat-square" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+### 🎯 Ultimate Curated Toolkit & Ecosystem for Product-Led Growth, In-App Guidance, Product Analytics, Feature Flags, Session Replay & Experimentation
 
-*Focused on Product Analytics, In-App Guidance, User Onboarding, Feature Adoption, Experiments & Product-Led Growth Tooling*  
+*Empowering Product Managers, Growth Engineers, SaaS Founders, and Data Teams to Build Self-Serve Product Experiences.*
 
-**Last updated: August 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Product-Led Growth (PLG)**. These tools help SaaS and digital product teams understand user behavior, guide users through onboarding and feature discovery, run experiments, manage feature flags, and drive adoption and expansion through the product itself.
-
-
-
-**Examples** include Pendo, Appcues, Userpilot, Userflow, Chameleon, CommandBar, Hopscotch, Navattic, Endgame, Stonly, Amplitude, PostHog, Gainsight PX, and Heap (the category leaders).
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for product analytics, feature flags, experimentation, session replay, and related open tooling — ideal for engineering-led and privacy-conscious teams seeking full data ownership and transparent alternatives to commercial PLG platforms.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-| Platform | Description | Starting Price | Free Tier / Trial Limits |
-| :--- | :--- | :--- | :--- |
-| **[Pendo](https://www.pendo.io/)** | Comprehensive product experience platform combining analytics, in-app guidance, feedback, and roadmapping for enterprise PLG and digital adoption. | $15,000/year (Base plan estimated) | Free forever (up to 500 Monthly Active Users) |
-| **[Appcues](https://www.appcues.com/)** | User onboarding and in-app engagement platform focused on fast, no-code experiences across web, mobile, email, and push. | $249/month (Essentials plan, annual billing) | 14-day free trial (no free forever plan) |
-| **[Userpilot](https://userpilot.com/)** | Product growth platform that unifies analytics, onboarding, in-app messaging, and feedback for mid-market SaaS teams. | $299/month (Starter plan up to 2,000 MAUs) | 14-day free trial (no free forever plan) |
-| **[Userflow](https://www.userflow.com/)** | Product adoption and onboarding tool with strong flow builders, analytics, and AI-assisted guidance features. | $240/month (Startup plan up to 3,000 MAUs) | 14-day free trial (no free forever plan) |
-| **[Chameleon](https://www.chameleon.io/)** | Design-oriented product adoption platform for building tours, tooltips, and surveys with high customization. | $279/month (Startup plan up to 2,000 MTUs) | 14-day free trial (no free forever plan) |
-| **[CommandBar](https://www.commandbar.com/)** | AI-powered in-app assistance and command palette platform that helps users discover features and complete tasks. | $249/month (Standard plan) | Free trial / Demo request available (no free forever plan) |
-| **[Hopscotch](https://www.hopscotch.club/)** | Product adoption and interactive demo / onboarding experiences aimed at improving activation and feature discovery. | $99/month (Starter plan) | 14-day free trial |
-| **[Navattic](https://www.navattic.com/)** | Interactive product demo and guided tour platform used heavily in PLG and sales-assisted motions. | $500/month (Base plan) | Free Starter plan (1 user seat, 1 interactive demo capture) |
-| **[Endgame](https://www.endgame.io/)** | Product-led growth and customer success tooling focused on activation, expansion, and in-product experiences. | $1,000/month (Growth plan) | 14-day free trial / Demo access |
-| **[Stonly](https://www.stonly.com/)** | Knowledge base and interactive guidance platform that supports self-serve support and in-product help. | $124/month (Starter plan) | Free plan (up to 5 guides & 1,000 guide views/month) |
-| **[Amplitude](https://amplitude.com/)** | Leading product analytics platform for behavioral insights, experimentation, and growth analysis at scale. | $49/month (Plus plan starting over free tier) | Free forever (up to 2,000,000 events/month) |
-| **[PostHog](https://posthog.com/)** | All-in-one product analytics, session replay, feature flags, experiments, and surveys platform with a strong open-source core. | $0.00005/event (Pay-as-you-go above free tier) | Free forever (1,000,000 events & 5,000 recordings/month) |
-| **[Gainsight PX](https://www.gainsight.com/product-experience/)** | Product experience and digital adoption platform focused on in-app guidance, analytics, and customer success alignment. | $500/month (PX Essentials estimated) | Free tier (up to 100 Monthly Active Users) |
-| **[Heap](https://www.heap.io/)** | Autocapture-focused product analytics platform that automatically tracks user interactions for exploratory analysis. | $3,600/year (Growth plan starting tier) | Free forever (up to 10,000 sessions/month) |
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[PostHog](https://github.com/PostHog/posthog)**  
-
-  Leading open-source product analytics platform that includes event analytics, session replay, feature flags, A/B testing, surveys, error tracking, and more — fully self-hostable.
-
-
-
-- **[GrowthBook](https://github.com/growthbook/growthbook)**  
-
-  Open-source feature flags, experimentation, and product analytics platform that is warehouse-native and supports advanced statistical methods.
-
-
-
-- **[Flagsmith](https://github.com/Flagsmith/flagsmith)**  
-
-  Open-source feature flag and remote configuration platform with strong SDKs, targeting rules, and self-hosting support.
-
-
-
-- **[Unleash](https://github.com/Unleash/unleash)**  
-
-  Popular open-source feature management and feature flag system designed for progressive delivery and experimentation.
-
-
-
-- **[Matomo](https://github.com/matomo-org/matomo)**  
-
-  Mature open-source web and product analytics platform focused on privacy and full data ownership.
-
-
-
-- **[Plausible / Umami / similar privacy analytics](https://github.com/)**  
-
-  Lightweight, open-source, privacy-friendly analytics alternatives that can serve basic product usage tracking needs.
-
-
-
-- **[Open-source Session Replay & Heatmap Tools](https://github.com/)**  
-
-  Community projects for capturing and replaying user sessions as complements to analytics platforms.
-
-
-
-- **[In-app Guidance & Tour Libraries](https://github.com/)**  
-
-  Open-source JavaScript libraries and frameworks for building product tours, tooltips, and onboarding flows.
-
-
-
-- **[Experimentation & Stats Engines](https://github.com/)**  
-
-  Standalone open-source statistical libraries and A/B testing frameworks used alongside feature flag systems.
-
-
-
-- **[Event Tracking & CDP Open Alternatives](https://github.com/)**  
-
-  Open-source customer data and event pipeline projects that feed product analytics and PLG tools.
-
-
-
-- **[Survey & Feedback Widgets](https://github.com/)**  
-
-  Self-hostable open-source survey and in-app feedback collection tools.
-
-
-
-- **[Feature Flag SDKs & Edge Evaluation](https://github.com/)**  
-
-  Lightweight open-source SDKs and edge-compatible flag evaluation libraries for custom implementations.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **All-in-one**: PostHog is the most complete open-source PLG-oriented platform (analytics + flags + experiments + replay).
-
-- **Experimentation focus**: GrowthBook excels as a warehouse-native open-source experimentation and flagging system.
-
-- **Lightweight flags**: Flagsmith and Unleash are excellent dedicated open-source feature flag solutions.
-
-- **Privacy analytics**: Matomo and similar tools for teams prioritizing data ownership.
-
-- Many specialized **onboarding libraries**, **tour trackers**, and **experimentation** projects continue to appear on GitHub.
-
-
-
-**Frameworks for building custom systems**: Combine **PostHog or GrowthBook** as the core analytics/experimentation layer, open feature flag systems, session replay components, and open in-app guidance libraries to create a full self-hosted Product-Led Growth stack.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- PLG and product analytics tools process user behavior data; ensure compliance with privacy regulations (GDPR, CCPA, etc.) and obtain necessary consents.
-
-- Self-hosted open-source solutions require proper infrastructure, data governance, and security practices for production use.
-
-
+**Last updated: August 2026** 📅
 
 ---
 
+</div>
 
+## 📌 Executive Overview
 
-**Made for product managers, growth teams, engineers, and PLG-focused SaaS companies.**  
+This repository is a curated collection of top-tier **SaaS platforms** and high-impact **open-source GitHub projects** designed for **Product-Led Growth (PLG)**. These tools enable software teams to analyze behavioral data, automate user onboarding, trigger interactive product tours, run A/B test experiments, roll out feature flags, and drive viral retention directly inside the product experience.
 
-Let's make product-led growth tooling more open, transparent, and developer-friendly.
+- 🏢 **Commercial SaaS Leaders**: Amplitude, Pendo, Gainsight PX, PostHog Cloud, Appcues, Heap, Userpilot, Userflow, Chameleon, CommandBar, Navattic, Stonly, Endgame, Hopscotch.
+- 🔓 **Open-Source Tooling**: Self-hostable, privacy-first analytics engines, feature management systems, experimentation hubs, session recording, and tour guidance libraries.
+
+---
+
+## 📑 Table of Contents
+
+- [🏢 SaaS & Hosted PLG Platforms](#-saas--hosted-plg-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [💡 Architectural Playbooks & Tech Stacks](#-architectural-playbooks--tech-stacks)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#%EF%B8%8F-disclaimer)
+- [⭐ Star History](#-star-history)
+
+---
+
+## 🏢 SaaS & Hosted PLG Platforms
+
+*Sorted by Valuation / Annual Revenue / Market Cap (Descending)* 📈
+
+| Platform | Description | Valuation / Revenue | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Pendo](https://www.pendo.io/)** | Comprehensive enterprise product experience platform combining analytics, in-app guidance, feedback, and roadmapping. | ~$2.6B Valuation (~$300M ARR) | $15,000/year (Base plan estimated) | Free forever (up to 500 Monthly Active Users) |
+| **[Amplitude](https://amplitude.com/)** | Industry-standard product analytics platform for deep behavioral insights, customer journeys, and experimentation. | ~$1.5B Market Cap (~$410M ARR) | $49/month (Plus plan starting over free tier) | Free forever (up to 2,000,000 events/month) |
+| **[PostHog](https://posthog.com/)** | All-in-one product suite combining analytics, session replay, feature flags, A/B testing, and user surveys. | $1.4B Valuation (Fast growing) | $0.00005/event (Pay-as-you-go above free limits) | Free forever (1,000,000 events & 5,000 recordings/month) |
+| **[Gainsight PX](https://www.gainsight.com/product-experience/)** | Enterprise product experience and digital adoption platform aligning user onboarding with customer success. | $1.1B Acquisition (~$230M+ Rev) | $500/month (PX Essentials estimated) | Free tier (up to 100 Monthly Active Users) |
+| **[Heap](https://www.heap.io/)** | Autocapture product analytics tool automatically capturing user clicks, swipes, and pageviews for retro analysis. | $960M Acquisition (~$70M ARR) | $3,600/year (Growth plan starting tier) | Free forever (up to 10,000 sessions/month) |
+| **[Appcues](https://www.appcues.com/)** | No-code user onboarding and engagement builder for web and mobile apps. | ~$35M ARR | $249/month (Essentials plan, annual billing) | 14-day free trial (no free forever plan) |
+| **[Chameleon](https://www.chameleon.io/)** | Deeply customizable product adoption platform for interactive tours, tooltips, microsurveys, and banners. | ~$12.2M ARR | $279/month (Startup plan up to 2,000 MTUs) | 14-day free trial (no free forever plan) |
+| **[Stonly](https://www.stonly.com/)** | Interactive guide and knowledge base platform providing step-by-step contextual support inside web applications. | ~$11.2M ARR ($25.5M Funded) | $124/month (Starter plan) | Free plan (up to 5 guides & 1,000 guide views/month) |
+| **[Userpilot](https://userpilot.com/)** | Product growth and activation suite unifying analytics, in-app flows, contextual messaging, and feedback. | ~$9.5M ARR | $299/month (Starter plan up to 2,000 MAUs) | 14-day free trial (no free forever plan) |
+| **[Navattic](https://www.navattic.com/)** | Interactive demo platform enabling PLG sales teams to build shareable guided product showcases. | ~$7.7M ARR | $500/month (Base plan) | Free Starter plan (1 user seat, 1 interactive demo capture) |
+| **[Userflow](https://www.userflow.com/)** | Modern onboarding and in-app guidance platform with AI assistants and sleek no-code flow builders. | ~$4.6M ARR ($60M Acquired) | $240/month (Startup plan up to 3,000 MAUs) | 14-day free trial (no free forever plan) |
+| **[CommandBar](https://www.commandbar.com/)** | AI-assisted user nudges, command palette search, and copilot assist for rapid feature discovery. | ~$1.8M ARR (Acquired by Amplitude) | $249/month (Standard plan) | Free trial / Demo request available (no free forever plan) |
+| **[Endgame](https://www.endgame.io/)** | Product-led sales platform connecting product usage data to CRM workflows to highlight expansion readiness. | ~$1M ARR ($30M+ Funded) | $1,000/month (Growth plan) | 14-day free trial / Demo access |
+| **[Hopscotch](https://www.hopscotch.club/)** | Light product adoption tool for building interactive onboarding flows and feature announcements. | Bootstrap / Micro-SaaS | $99/month (Starter plan) | 14-day free trial |
+
+---
+
+## 🔓 Open-Source GitHub Projects
+
+*Sorted by GitHub Star Count (Descending)* ⭐
+
+- **[umami-software/umami](https://github.com/umami-software/umami)** <a href="https://github.com/umami-software/umami/stargazers"><img src="https://img.shields.io/github/stars/umami-software/umami?style=social&color=white" alt="Star"/></a>  
+  Fast, privacy-focused open-source website and product analytics platform serving as an elegant alternative to Google Analytics.
+
+- **[PostHog/posthog](https://github.com/PostHog/posthog)** <a href="https://github.com/PostHog/posthog/stargazers"><img src="https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white" alt="Star"/></a>  
+  The leading open-source product engineering platform. Includes event analytics, session replay, feature flags, A/B testing, user surveys, and error tracking — fully self-hostable.
+
+- **[plausible/analytics](https://github.com/plausible/analytics)** <a href="https://github.com/plausible/analytics/stargazers"><img src="https://img.shields.io/github/stars/plausible/analytics?style=social&color=white" alt="Star"/></a>  
+  Lightweight and open-source web analytics tool. No cookies and fully compliant with GDPR, CCPA, and PECR.
+
+- **[kamranahmedse/driver.js](https://github.com/kamranahmedse/driver.js)** <a href="https://github.com/kamranahmedse/driver.js/stargazers"><img src="https://img.shields.io/github/stars/kamranahmedse/driver.js?style=social&color=white" alt="Star"/></a>  
+  Lightweight, vanilla JavaScript engine for driving user attention, product tours, popover step guidance, and feature highlights.
+
+- **[matomo-org/matomo](https://github.com/matomo-org/matomo)** <a href="https://github.com/matomo-org/matomo/stargazers"><img src="https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white" alt="Star"/></a>  
+  Powerful, battle-tested open-source analytics platform providing 100% data ownership, heatmap recording, and complete user analytics.
+
+- **[rrweb-io/rrweb](https://github.com/rrweb-io/rrweb)** <a href="https://github.com/rrweb-io/rrweb/stargazers"><img src="https://img.shields.io/github/stars/rrweb-io/rrweb?style=social&color=white" alt="Star"/></a>  
+  Open-source web session recorder and player used to record and replay DOM interactions for session analysis and debugging.
+
+- **[Unleash/unleash](https://github.com/Unleash/unleash)** <a href="https://github.com/Unleash/unleash/stargazers"><img src="https://img.shields.io/github/stars/Unleash/unleash?style=social&color=white" alt="Star"/></a>  
+  Enterprise-grade open-source feature management and feature flag service for progressive deployment and canary releases.
+
+- **[formbricks/formbricks](https://github.com/formbricks/formbricks)** <a href="https://github.com/formbricks/formbricks/stargazers"><img src="https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white" alt="Star"/></a>  
+  Open-source survey software built for SaaS products to collect in-app customer feedback, NPS scores, and micro-surveys.
+
+- **[growthbook/growthbook](https://github.com/growthbook/growthbook)** <a href="https://github.com/growthbook/growthbook/stargazers"><img src="https://img.shields.io/github/stars/growthbook/growthbook?style=social&color=white" alt="Star"/></a>  
+  Warehouse-native open-source feature flagging and A/B testing platform with advanced Bayesian and Frequentist statistics support.
+
+- **[Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith)** <a href="https://github.com/Flagsmith/flagsmith/stargazers"><img src="https://img.shields.io/github/stars/Flagsmith/flagsmith?style=social&color=white" alt="Star"/></a>  
+  Open-source feature flag and remote configuration engine for web, mobile, and server-side applications.
+
+---
+
+## 💡 Architectural Playbooks & Tech Stacks
+
+Combine best-of-breed open-source projects to build a zero-vendor-lock-in PLG infrastructure:
+
+```mermaid
+graph TD
+    A["👤 User Actions (Web & Mobile Apps)"] --> B["⚡ Event Collector & Tracking"]
+    B --> C["📊 Analytics & Storage (PostHog / Umami / GrowthBook)"]
+    A --> D["🚩 Feature Flags & Remote Config (Unleash / Flagsmith)"]
+    A --> E["🎥 Session Replay (rrweb)"]
+    A --> F["💡 In-App Tours & Guidance (Driver.js)"]
+    A --> G["💬 In-App Surveys (Formbricks)"]
+```
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are warmly welcome! Help us maintain the definitive guide to PLG software:
+
+1. 🍴 Fork this repository.
+2. ✏️ Edit `README.md` following the tabular or badge format (ensure proper sorting by star counts or financial valuations).
+3. 🔗 Include accurate project URLs, star badges linked to stargazers, and realistic metrics.
+4. 🚀 Submit a Pull Request with a brief explanation of your addition.
+
+Refer to [Awesome Awesome Awesome](https://github.com/ishandutta2007/Awesome-Awesome-Awesome) for general awesome-list guidelines.
+
+---
+
+## ⚠️ Disclaimer
+
+- This curated list is maintained by the community for informational and educational purposes.
+- All product names, logos, and trademarks belong to their respective owners.
+- Ensure your telemetry and behavioral tracking setups comply with regional privacy laws (GDPR, CCPA, HIPAA).
+
+---
+
+## ⭐️ Star History
+
+<div align="center">
+<a href="https://www.star-history.com/?repos=ishandutta2007%2FAwesome-Product-Led-Growth-Platform&type=date&legend=bottom-right">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Product-Led-Growth-Platform&type=date&theme=dark&legend=bottom-right" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Product-Led-Growth-Platform&type=date&legend=bottom-right" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Product-Led-Growth-Platform&type=date&legend=bottom-right" />
+</picture>
+</a>
+</div>
+
+---
+
+**Made with ❤️ for product managers, growth hackers, and software engineers.**
